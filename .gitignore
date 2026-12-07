@@ -1,0 +1,89 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Private research implementation
+private/
+internal/
+research/
+original/
+archive/
+src/
+*_private.py
+*_original.py
+*_internal.py
+
+# Raw and processed datasets
+data/
+datasets/
+raw_data/
+processed_data/
+*.csv
+*.xlsx
+*.xls
+*.json
+*.parquet
+*.feather
+*.db
+*.sqlite
+
+# Original notebooks
+notebooks/
+*.ipynb
+.ipynb_checkpoints/
+
+# Trained models and checkpoints
+models/
+checkpoints/
+*.pkl
+*.pickle
+*.joblib
+*.onnx
+*.pt
+*.h5
+
+# Private reports and documentation
+reports/
+*.pdf
+*.docx
+*.pptx
+CHANGELOG.md
+
+# Experimental outputs
+results/
+outputs/
+logs/
+*.log
+
+# Compressed files
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Spark artifacts
+spark-warehouse/
+metastore_db/
+derby.log
