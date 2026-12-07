@@ -148,15 +148,7 @@ by the public portfolio code.
 | Seaborn | Statistical visualization |
 | Google Colab | Original development environment |
 
-## Repository Structure
 
-    athlete-readiness-prediction/
-    ├── README.md
-    ├── data_preprocessing.py
-    ├── readiness_analysis.py
-    ├── requirements.txt
-    ├── .gitignore
-    └── visualizations/
 
 ## Research Limitations
 
